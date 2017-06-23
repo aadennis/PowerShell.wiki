@@ -2,6 +2,7 @@
 
 PowerShell based utilities, including:
 * Desired State Configuration (DSC)
+* Hash table sandbox
 * File handling, including
   * conversion from avi to mp4, using Handbrake's CLI
   * getting the size of a set of files in a folder and subfolders
