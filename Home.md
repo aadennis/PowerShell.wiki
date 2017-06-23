@@ -4,6 +4,7 @@ PowerShell based utilities, including:
 * Desired State Configuration (DSC)
 * Hash table sandbox
 * Azure
+  * Templates
 * PowerShell objects and custom objects
 * File handling, including
   * conversion from avi to mp4, using Handbrake's CLI
