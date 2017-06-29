@@ -2,6 +2,7 @@
 
 PowerShell based utilities, including:
 * Desired State Configuration (DSC)
+* Pester-based tests
 * Hash table sandbox
 * Azure
   * Templates
